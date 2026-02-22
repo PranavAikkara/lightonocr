@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AWS & Deployment Data
+deploy_error.log
+test-uploads/
+receipt.jpeg
+inputs.txt
+*.json
+!requirements.txt
+!package.json

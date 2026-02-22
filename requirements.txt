@@ -1,0 +1,5 @@
+transformers>=5.0.0
+pillow
+pypdfium2
+flask
+gunicorn
